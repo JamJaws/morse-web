@@ -7,7 +7,7 @@
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
   "dependencies": {
-    "debounce": "3.0.0",
+    "debounce": "4.0.0",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-icons": "5.7.0",
